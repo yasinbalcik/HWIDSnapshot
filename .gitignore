@@ -1,0 +1,13 @@
+bin/
+obj/
+dist/
+publish/
+.vs/
+*.user
+*.zip
+*.exe
+snap_*.json
+baseline.json
+language.txt
+changes.log
+
